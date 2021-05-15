@@ -33,3 +33,12 @@ EXTRA RESOURCES : 👉🏻 http://www.trimengineering.in/blog/yarn-winding-impor
 
 
 ## Average pricing of Winding machine in India : 
+
+
+| unit | minimum price | maximum price |
+| --------------- | --------------- | --------------- |
+| Piece| Rs 70,000.00 |Rs 85,000.00 |
+| Set| Rs 1,60,000.00 | Rs 8,50,000.00 |
+
+
+
