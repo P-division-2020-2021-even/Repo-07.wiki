@@ -1,5 +1,10 @@
 # introduction : Welcome to repo 7!
 
+## Project topic : Winding Machine.
+### Sub Topic : Thread Winding Machine.
+
+### Project Aim : To make a thread winding machine(with less expenses).
+
 ## Team members : 
 
 
@@ -10,7 +15,8 @@
 | Prathana .O. | 1641 | 01FE20
 | Arnav .P. | 1632 | 01FE20BCS306
 
-## Project topic : Winding Machine.
-### Sub Topic : Thread Winding Machine.
+
+
+
 
 
