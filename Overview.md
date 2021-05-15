@@ -1,15 +1,16 @@
-# introduction : Welcome to repo 7!
+# Definition Of Winding :
+## The process of transferring yarns from ring, bobbin, hank into a suitable package is called winding.
 
-## Team members : 
+# Objects Of Winding : 
 
+### 1. To remove yarns fault like hairiness, naps, slabs, foreign matters.
 
-| Name | Roll.N.0 | USN |
-| --------------- | --------------- | --------------- |
-| Mruthunjay .H.| 1665 | 01FE20|
-| Shraddha .D. | 1623 |  01FE20|
-| Prathana .O. | 1641 | 01FE20
-| Arnav .P. | 1632 | 01FE20BCS306
+### 2. To clean yarn.
 
-## Project topic : Winding Machine.
-### Sub Topic : Thread Winding Machine.
+### 3. To increase the quality of yarn.
 
+### 4. To get a suitable package.
+
+### 5. To store the yarn.
+ # Types of windings
+ 
