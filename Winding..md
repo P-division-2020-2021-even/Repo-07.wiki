@@ -12,5 +12,15 @@
 ### 4. To get a suitable package.
 
 ### 5. To store the yarn.
- # Types of windings
+ # Types of windings : 
+
+### Precision Winding
+By precision winding successive coils of yarn are laid close together in a parallel or near parallel manner. By this process it is possible to produce very dense package with maximum amount of yarn stored in a given volume.
+
+### Non Precision Winding 
+By this type of winding the package is formed by a single thread which is laid on the package at appreciable helix angle so that the layers cross one another and give stability to the package. The packages formed by this type of winding are less dense but is more stable.
+
+
+
+ EXTRA RESOURCES : 👉🏻  https://textileapex.blogspot.com/2014/01/winding-object.html
  
