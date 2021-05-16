@@ -28,4 +28,9 @@ By this type of winding the package is formed by a single thread which is laid o
 
 
  EXTRA RESOURCES : 👉🏻  https://textileapex.blogspot.com/2014/01/winding-object.html
+
+ 
+# Winding Process :
+
+![](https://github.com/P-division-2020-2021-even/Repo-07/blob/main/wiki%20images/3-s2.0-B9781845699307500025-f02-09-9781845699307.gif)
  
