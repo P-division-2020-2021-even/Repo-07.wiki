@@ -18,3 +18,5 @@
 3.To and fro dispense of thread.
 
 ## Function Tree
+
+![](https://github.com/P-division-2020-2021-even/Repo-07/blob/main/wiki%20images/function_tree.png)
